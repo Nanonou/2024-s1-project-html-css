@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>FAQ | ÉléganceDéco</title>
+        <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.15.4/css/all.css"/>
+        <script src="https://cdn.tailwindcss.com"></script>
+        <style>
+            details[open] > div {
+                background-color: lightgrey;
+                animation: fade 0.4s ease-in-out;
+            }
+
+            @keyframes fade {
+                0% {
+                    opacity: 0;
+                }
+
+                100% {
+                    opacity: 1;
+                }
+            }
+            
+            body {
+                margin: 0;
+                padding: 0;
+                overflow-x: hidden;
+            }
+
+            .background {
+                position: fixed;
+                top: 0;
+                left: 0;
+                width: 100%;
+                height: 100%;
+                z-index: -1;
+                background-image: url('img/ff.jpg');
+                background-size: cover;
+                background-position: center;
+                filter: blur(4px);
+                opacity: 0.7;
+            }
+
+            .content {
+                position: relative;
+                z-index: 1;
+            }
+
+            h1 .title {
+                font-size: 2.7rem;
+                font-family: sans-serif
+            }
+
+            h1 .subtitle {
+                font-size: 2rem;
+                font-family: 'Georgia', serif;
+                font-weight: normal;
+            }
+            #header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 80px;
+    background: #E3E6F3;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.6);
+    z-index: 999;
+    position: sticky;
+    top: 0;
+    left: 0;
+}
+#navbar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#navbar li {
+    list-style: none;
+    padding: 0 20px;
+    position: relative;
+}
+
+#navbar li a{
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 600;
+    color: #1a1a1a;
+    transition: 0.3s ease;
+}
+#navbar li a:hover,
+#navbar li a.active {
+    color: #088178;
+}
+#navbar li a.active::after,
+#navbar li a:hover::after{
+    content: "";
+    width: 30%;
+    height: 2px;
+    background: #088178;
+    position: absolute;
+    bottom: -4px;
+    left: 20px;
+}
+footer{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+.copyright img {
+    height: 150px; 
+    width: auto; 
+    margin-right: 10px;
+}
+footer .col{
+    display: flex;
+    flex-direction: column;
+   align-items: flex-start;
+   margin-bottom: 20px;
+}
+footer .logo {
+    margin-bottom: 30px;
+}
+footer .logo2 {
+    margin-bottom: -30px;
+}
+
+footer h4{
+    font-size: 14px;
+    padding-bottom: 20px;
+}
+
+footer p{
+    font-size: 13px;
+    margin: 0 0 8px 0 ;
+}
+
+footer a{
+    font-size: 13px;
+    text-decoration: none;
+    color: #222;
+    margin: 0 0 8px 0 ;
+    margin-bottom: 10px;
+}
+
+footer .follow{
+    color: #465b52;
+    padding-right: 4px;
+    cursor: pointer;
+}
+
+footer .follow i:hover,
+footer a:hover{
+    color: #088178;
+}
+
+footer .copyright {
+    width: 100%;
+    text-align: center;
+}
+        </style>     
+    </head>
+    <body>
+        <section id="header">
+            <a href="#"><img src="img/logo.png" class="logo" alt=""></a>
+            <div>
+              <ul id="navbar">
+                <li><a  href="index.html" target="_blank">Accueil</a></li>
+                <li><a href="blog.html" target="_blank">Blog</a></li>
+                <li><a class="active" href="faq.html" >FAQ</a></li>
+                <li><a href="collab.html" target="_blank">Collaborateurs</a></li>
+                <li><a  href="login1.html" target="_blank">Connexion</a></li>
+                <li><a href="cart.html"><ion-icon name="bag"></ion-icon></a></li>
+        
+              </ul>
+            </div>
+            </section>
+
+        <div class="background"></div>
+        <div class="my-16 max-w-3xl mx-auto px-6 sm:px-0">
+            <h1 class="text-center text-3xl sm:text-4xl font-extrabold text-white">
+                <span class="title">Besoin de précision ? FAQ</span><br>
+                <span class="subtitle italic">Nous sommes à votre écoute</span>
+            </h1>
+
+            <div class="mt-10 space-y-4">
+                <details class="border-2 rounded" style="font-family: 'sans-serif'; font-size: 1.2rem;">
+                    <summary class="p-4 font-bold text-lg text-white cursor-pointer" style="font-size: 1.3rem;">
+                        Qu'est-ce que votre entreprise propose exactement ?
+                    </summary>
+                    <div class="p-4 bg-gray-100 italic">
+                        Nous offrons une plateforme en ligne qui met en relation les clients avec des fabricants et des fournisseurs de 
+                        décorations pour toute pièce de la maison. Que vous cherchiez des meubles, des luminaires, des tapis, ou même des œuvres d'art, 
+                        nous vous facilitons la tâche en vous offrant un large choix d'options provenant de partenaires fiables et de qualité.
+                    </div>
+                </details>
+
+                <details class="border-2 rounded" style="font-family: 'sans-serif'; font-size: 1.2rem;">
+                    <summary class="p-4 font-bold text-lg text-white cursor-pointer " style="font-size: 1.3rem;">
+                        Les fabricants proposés sont-ils fiables ?
+                    </summary>
+                    <div class="p-4 bg-gray-100 italic">
+                        Oui, tous les fabricants et fournisseurs présents sur notre plateforme sont soigneusement sélectionnés pour leur expertise, 
+                        la qualité de leurs produits et leur fiabilité. Nous mettons un point d'honneur à garantir une expérience d'achat sûre et
+                         satisfaisante pour nos clients.
+                    </div>
+                </details>
+
+                <details class="border-2 rounded" style="font-family: 'sans-serif'; font-size: 1.2rem;">
+                    <summary class="p-4 font-bold text-lg text-white cursor-pointer " style="font-size: 1.3rem;">
+                        Puis-je retourner un produit si je ne suis pas satisfait ?
+                    </summary>
+                    <div class="p-4 bg-gray-100 italic">
+                        La politique de retour varie d'un fabricant à l'autre. Cependant, de nombreux fournisseurs offrent une période de retour 
+                        sous certaines conditions. Nous vous conseillons de vérifier la politique de retour spécifique de chaque produit sur la page 
+                        de celui-ci. <br>Heureusement, n'oubliez pas que nous vous accompagnerons pour la sélection de vos produits en fonction de votre 
+                        espace et de vos goûts. Rare sont les produits à être renvoyé car ceux-ci ont déjà été sélectionné avec attentions par nos 
+                        équipes et surtout selon vous.
+                    </div>
+                </details>
+
+                <details class="border-2 rounded" style="font-family: 'sans-serif'; font-size: 1.2rem;">
+                    <summary class="p-4 font-bold text-lg text-white cursor-pointer " style="font-size: 1.3rem;">
+                        Les produits sont-ils livrés dans toute la France ?
+                    </summary>
+                    <div class="p-4 bg-gray-100 italic">
+                     La majorité des produits proposés sont livrés partout en France. Les délais et frais de livraison peuvent varier en fonction
+                         du fabricant et de votre localisation. Nous vous fournissons toutes les informations nécessaires lors de l'achat pour que vous 
+                         soyez informé des conditions de livraison.
+                    </div>
+                </details>
+
+                <details class="border-2 rounded" style="font-family: 'sans-serif'; font-size: 1.2rem;">
+                    <summary class="p-4 font-bold text-lg text-white cursor-pointer " style="font-size: 1.3rem;">
+                        Proposez-vous des produits sur mesure ?
+                    </summary>
+                    <div class="p-4 bg-gray-100 italic">
+                        Certains de nos partenaires proposent des produits sur mesure pour mieux répondre à vos besoins spécifiques. 
+                        Que ce soit pour des meubles, des rideaux, des tapis, ou autres éléments de décoration, nous pouvons vous mettre en 
+                        relation avec des fabricants capables de créer des pièces uniques.
+                    </div>
+                </details>
+
+                <details class="border-2 rounded" style="font-family: 'sans-serif'; font-size: 1.2rem;">
+                    <summary class="p-4 font-bold text-lg text-white cursor-pointer " style="font-size: 1.3rem;">
+                        Est-ce que vos produits sont durables et respectueux de l'environnement ?
+                    </summary>
+                    <div class="p-4 bg-gray-100 italic">
+                        De nombreux fabricants partenaires proposent des produits écologiques et durables, fabriqués à partir de matériaux 
+                        respectueux de l'environnement. Si la durabilité et l'impact environnemental sont des critères importants pour vous, 
+                        vous trouverez sur notre plateforme une sélection de produits éco-responsables. N'hésitez pas à consulter les descriptions 
+                        de produits pour plus d'informations.
+                    </div>
+                </details>
+                
+                <div class="mt-10 bg-white/50 backdrop-blur-sm rounded-lg shadow-md p-6">
+                    <h2 class="text-2xl font-bold text-gray-800 mb-4">Toujours des questions ?</h2>
+                    <p class="text-gray-600 mb-4">Si votre question ne figure pas dans notre FAQ, posez-la ici :</p>
+                    <form action="/submit-question" method="POST">
+                        <div class="mb-4">
+                            <label for="question" class="block text-sm font-medium text-gray-700">Votre question</label>
+                            <textarea id="question" name="question" rows="4" required 
+                                class="mt-1 block w-full p-3 border border-gray-300 rounded-md shadow-sm focus:ring-blue-500 focus:border-blue-500"></textarea>
+                        </div>
+                        <button type="submit" 
+                            class="w-full bg-black text-white font-bold py-2 px-4 rounded hover:bg-gray-800 focus:outline-none focus:ring-2 focus:ring-blue-400">
+                            Envoyer votre question
+                        </button>
+                    </form>
+                </div>
+                
+            </div>
+        </div>
+    </body>
+</html>

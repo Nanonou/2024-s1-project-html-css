@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contrat de Confidentialité</title>
+    <style>
+        *{
+    padding: 0;
+    margin: 0;
+    font-family: var(--Quicksand);
+}
+ #header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 80px;
+    background: #E3E6F3;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.6);
+    z-index: 999;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+}
+#header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 30px;
+    background: #E3E6F3;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.6);
+    z-index: 1000;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+}
+#navbar {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    margin-left: 20px;
+}
+
+#navbar li {
+    list-style: none;
+    padding: 0 20px;
+    position: relative;
+}
+
+#navbar li a{
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 600;
+    color: #1a1a1a;
+    transition: 0.3s ease;
+}
+#navbar li a:hover,
+#navbar li a.active {
+    color: #088178;
+}
+#navbar li a.active::after,
+#navbar li a:hover::after{
+    content: "";
+    width: 30%;
+    height: 2px;
+    background: #088178;
+    position: absolute;
+    bottom: -4px;
+    left: 20px;
+}
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 20px;
+            background-color: #f9f9f9;
+            color: #333;
+        }
+       
+        .main-container {
+            max-width: 800px;
+            margin: 80px auto;
+            background: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+        h1, h2 {
+            color: #444;
+        }
+        h1 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        p {
+            margin: 10px 0;
+        }
+        ul {
+            margin: 10px 0;
+            padding-left: 20px;
+        }
+        ul li {
+            margin-bottom: 8px;
+        }
+        .signature {
+            margin-top: 30px;
+            text-align: center;
+            font-style: italic;
+            color: #666;
+        }
+       
+    </style>
+</head>
+<body>
+    <section id="header">
+        <a href="#"><img src="img/logo.png" class="logo" alt=""></a>
+        <div>
+          <ul id="navbar">
+            <li><a class="active" href="index.html" target="_blank">Accueil</a></li>
+            <li><a href="blog.html" target="_blank">Blog</a></li>
+            <li><a href="faq.html" target="_blank">FAQ</a></li>
+            <li><a href="collab.html" target="_blank">Collaborateurs</a></li>
+            <li><a href="login1.html" target="_blank">Connexion</a></li>
+            <li><a href="cart.html"><ion-icon name="bag"></ion-icon></a></li>
+    
+          </ul>
+        </div>
+    </section>
+    <div class="main-container">
+        <h1>Contrat de Confidentialité</h1>
+        <p>
+            Ce contrat de confidentialité  est établi entre ÉléganceDéco et le client.
+            Il est destiné à protéger les informations confidentielles échangées entre les parties.
+        </p>
+        <h2>1. Définition des informations confidentielles</h2>
+        <p>
+            Les informations confidentielles incluent, mais ne se limitent pas à :
+        </p>
+        <ul>
+            <li>Les données commerciales ou stratégiques</li>
+            <li>Les informations techniques ou financières</li>
+            <li>Les secrets professionnels</li>
+        </ul>
+        <h2>2. Obligations des parties</h2>
+        <p>
+            Les parties conviennent de :
+        </p>
+        <ul>
+            <li>Protéger les informations confidentielles contre tout accès non autorisé.</li>
+            <li>Utiliser les informations exclusivement à des fins convenues.</li>
+            <li>Ne pas divulguer les informations à des tiers sans autorisation préalable.</li>
+        </ul>
+        <h2>3. Durée</h2>
+        <p>
+            Ce contrat prend effet à partir de la date de signature et reste valable pendant une durée de [X années].
+        </p>
+        <h2>4. Lois applicables</h2>
+        <p>
+            Ce contrat est régi par les lois en vigueur dans le pays/région de [Insérer la juridiction].
+        </p>
+        <div class="signature">
+            <p>Signé le [Date]</p>
+            <p>________________________</p>
+            <p>[Nom du Signataire]</p>
+        </div>
+        </div>
+    </main>
+        <div class="footer">
+            <p>© 2025 -Bouchane, Laporte, Pastresse - Nous faisons de votre confort notre prioritée</p>
+        </div>
+    </div>
+</body>
+</html>
